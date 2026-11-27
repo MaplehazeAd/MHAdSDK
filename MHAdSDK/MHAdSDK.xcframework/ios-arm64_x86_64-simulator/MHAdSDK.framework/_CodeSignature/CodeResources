@@ -18,7 +18,7 @@
 		</data>
 		<key>Headers/MHAdSDK.h</key>
 		<data>
-		lRzeaUEjBsgDXEslCAUG36psEfY=
+		2a5vvp0P3Y20rP1uWa9P0Z8TmWk=
 		</data>
 		<key>Headers/MHMacro.h</key>
 		<data>
@@ -26,11 +26,15 @@
 		</data>
 		<key>Headers/MHNativeAd.h</key>
 		<data>
-		I95+cPRxcVEkW4Tpwqp3FQPnvYU=
+		ZoIQ4Ytm0YMO6nKoXf7Fg/W1Mrs=
 		</data>
 		<key>Headers/MHNativeAdCouponModel.h</key>
 		<data>
 		uxS6WI8rJ5b0S1/XtJJehz2wons=
+		</data>
+		<key>Headers/MHNativeAdMediaView.h</key>
+		<data>
+		9YkUIx7MaOwtHFre0vX5QL3bjwU=
 		</data>
 		<key>Headers/MHNativeAdModel.h</key>
 		<data>
@@ -38,7 +42,7 @@
 		</data>
 		<key>Headers/MHNativeAdView.h</key>
 		<data>
-		Hrk+ClRk+de6RkmE0dbSxx8MmMU=
+		0ynZEpO/RCppEP9WjP7HEmVm3y0=
 		</data>
 		<key>Headers/MHRewardedVideoAd.h</key>
 		<data>
@@ -364,11 +368,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			lRzeaUEjBsgDXEslCAUG36psEfY=
+			2a5vvp0P3Y20rP1uWa9P0Z8TmWk=
 			</data>
 			<key>hash2</key>
 			<data>
-			QqVhnxT+5Gt9sJ1RLUq8fhPyvIiEi7M32Db+y8INxYw=
+			8YBCELpeeQqPHag0D5CtjSucCzhOg9CTA9Hpp3c51Lg=
 			</data>
 		</dict>
 		<key>Headers/MHMacro.h</key>
@@ -386,11 +390,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			I95+cPRxcVEkW4Tpwqp3FQPnvYU=
+			ZoIQ4Ytm0YMO6nKoXf7Fg/W1Mrs=
 			</data>
 			<key>hash2</key>
 			<data>
-			LrP5Uxzwi+VbWi9eKGSlc3U0L9j0XTivmBJJd42MBrY=
+			s2lKhI69NrQbOmWdaxzO87JJSQJ1e7uX2EdTAS+i8vU=
 			</data>
 		</dict>
 		<key>Headers/MHNativeAdCouponModel.h</key>
@@ -402,6 +406,17 @@
 			<key>hash2</key>
 			<data>
 			msu7+V6u3aljH1D4oQSabCWoAuL7P4WLObpXa3mqdwI=
+			</data>
+		</dict>
+		<key>Headers/MHNativeAdMediaView.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			9YkUIx7MaOwtHFre0vX5QL3bjwU=
+			</data>
+			<key>hash2</key>
+			<data>
+			qGQYJMSfsAZLzeFgwPBLvNoGWUNA+E7OuI5IFvuf8vU=
 			</data>
 		</dict>
 		<key>Headers/MHNativeAdModel.h</key>
@@ -419,11 +434,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Hrk+ClRk+de6RkmE0dbSxx8MmMU=
+			0ynZEpO/RCppEP9WjP7HEmVm3y0=
 			</data>
 			<key>hash2</key>
 			<data>
-			YVRZTn84lFnQMYIQrT7/cmYB4CiMm/SPPJeeQxxiGpM=
+			8O5sNa7hYDaee3Ag7LObRW0ilYezLRJxNnw/7RbCSTg=
 			</data>
 		</dict>
 		<key>Headers/MHRewardedVideoAd.h</key>

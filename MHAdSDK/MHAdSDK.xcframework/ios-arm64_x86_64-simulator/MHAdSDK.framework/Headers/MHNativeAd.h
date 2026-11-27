@@ -86,7 +86,7 @@ NS_ASSUME_NONNULL_BEGIN
 - (void)updateAutoPlay:(BOOL)isAutoPlayMobileNetwork;
 
 /// 展示广告。
-- (BOOL)showInViews:(NSArray<MHNativeAdView *> *)views withClickableViewsArray:(NSArray<NSArray<UIView *> *> *)clickableViewsArray;
+- (BOOL)registerContainers:(NSArray<MHNativeAdView *> *)views withClickableViewsArray:(NSArray<NSArray<UIView *> *> *)clickableViewsArray;
 
 // 解绑view
 - (void)unregisterView;

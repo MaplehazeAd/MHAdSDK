@@ -22,6 +22,7 @@
 #import <MHAdSDK/MHNativeAdModel.h>
 #import <MHAdSDK/MHNativeAdCouponModel.h>
 #import <MHAdSDK/MHNativeAdView.h>
+#import <MHAdSDK/MHNativeAdMediaView.h>
 
 // 开屏广告
 #import <MHAdSDK/MHSplashAd.h>

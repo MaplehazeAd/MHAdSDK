@@ -65,6 +65,7 @@ SDK名称：枫岚互联 iOS SDK
 | 1.4.6.2     | 1. 兼容旧版本GDT SDK<br />2. 优化打包流程<br />3. 新增原生自渲染videoDuration和videoUrl接口 | 2026.09.18   |
 | 1.4.7       | 1. 优化上报<br />2. 新增 JAD SDK 原生优惠券信息返回          | 2026.10.14   |
 | 1.4.7.3     | 1. 优化激励视频<br />2. 优化原生自渲染                       | 2026.11.06   |
+| 1.4.8       | 1. 优化AppList上报<br />2. 解决固价-拦截价问题<br />3. 原生自渲染 MHNativeAdView 新增返回 mediaView，支持play pause调用<br />4. 原生自渲染 MHNativeAd 接口 showInViews 改名 registerContainers | 2026.11.27   |
 
  
 
@@ -602,7 +603,7 @@ BOOL isShow = [self.rewardedVideoAd showAdFromRootViewController:self];
 展示原生广告
 
 ```objective-c
-[self.nativeAd showInViews:@[nativeView.adView] withClickableViewsArray:@[@[view]]];
+[self.nativeAd registerContainers:@[nativeView.adView] withClickableViewsArray:@[@[view]]];
 ```
 
 对应的解绑原生广告
@@ -720,6 +721,33 @@ MHNativeAdModel 模型
 ```
 
  
+
+自渲染UI 对象 MHNativeAdView 里面返回了 mediaView 
+
+```objective-c
+/// 原生广告媒体视图（视频广告返回播放器视图，图片广告返回 nil）请在曝光之后获取
+/// registerContainer 时绑定数据,根据是不是videoAd来创建 mediaView
+/// 所以 registerContainer 之前调用为空
+@property(nonatomic, strong, readonly, nullable) MHNativeAdMediaView *mediaView;
+```
+
+
+
+MHNativeAdMediaView 模型
+
+```objective-c
+NS_ASSUME_NONNULL_BEGIN
+@interface MHNativeAdMediaView : UIView
+/// 播放视频
+- (void)play;
+/// 暂停视频
+- (void)pause;
+@end
+```
+
+
+
+
 
 原生广告竞价
 
